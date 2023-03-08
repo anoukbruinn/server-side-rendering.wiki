@@ -12,18 +12,18 @@ Het werk van nu hebben we besproken en een moodboard van gemaakt. Zie foto:
 
 Ik heb een debriefing gemaakt en deze is door Tolga naar de opdrachtgever gestuurd. 
 
-## Ontwerpen
+## Ontwerpen📝
 
 --
 
-## Bouwen 
+## Bouwen 🛠
 
 --
 
-## integreren
+## integreren💃🏽
 
 --
 
-## Testen 
+## Testen ✅
 
 Elke keer opnieuw testen of het werkt. 
