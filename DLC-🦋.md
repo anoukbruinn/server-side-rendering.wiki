@@ -33,5 +33,5 @@ De feedback van de opdrachtgever aan ons allen:
 
 ## Testen ✅
 
-Elke keer opnieuw testen of het werkt. Aan de hand van npm start in de terminal, en daarna kijken of er errors zijn en of alles nog werkt op de internet server.
+Elke keer opnieuw testen of het werkt. Aan de hand van npm start in de terminal, en daarna kijken of er errors zijn en of alles nog werkt op de internet server. Als dit niet zo was moest ik kijken wat er fout was.
 <img width="550" alt="Scherm­afbeelding 2023-03-13 om 12 04 57" src="https://user-images.githubusercontent.com/112856687/224684167-c286133c-ba6f-412d-93e8-dd492ee00bd5.png">
