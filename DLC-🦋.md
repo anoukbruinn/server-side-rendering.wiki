@@ -33,4 +33,4 @@ De feedback van de opdrachtgever aan ons allen:
 
 ## Testen ✅
 
-Elke keer opnieuw testen of het werkt. 
+Elke keer opnieuw testen of het werkt. Aan de hand van npm start, en daarna kijken of er errors zijn en of alles nog werkt op de internet server
