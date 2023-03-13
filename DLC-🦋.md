@@ -21,7 +21,9 @@ De feedback van de opdrachtgever aan ons allen:
 
 ## Ontwerpen📝
 
---
+Dit zijn de links naar de Figma's van mijn nieuwe design voor buurtcampus oost hun website. Aan de hand van de gesprekken die we laatst hebben gehad ben ik opnieuw begonnen. ik heb een wireframe gemaakt en een prototype van de website.
+
+[Wireframes](https://www.figma.com/file/6QbT1mdHkovwOzDbHUttaT/buurtcampus?node-id=0%3A1&t=1u915rWRuzGEdMw0-0)
 
 ## Bouwen 🛠
 
