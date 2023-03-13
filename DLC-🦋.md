@@ -11,6 +11,10 @@ Het werk van nu hebben we besproken en een moodboard van gemaakt. Zie foto:
 ### Debriefing 
 
 Ik heb een debriefing gemaakt en deze is door Tolga naar de opdrachtgever gestuurd. 
+<img width="550" alt="Scherm­afbeelding 2023-03-13 om 12 01 39" src="https://user-images.githubusercontent.com/112856687/224683501-129987d6-2551-44aa-be9f-b31b46a85b9a.png">
+<img width="550" alt="Scherm­afbeelding 2023-03-13 om 12 01 45" src="https://user-images.githubusercontent.com/112856687/224683527-1efb3944-be63-45fb-88a3-9eb8eeb1114a.png">
+
+
 
 De feedback van de opdrachtgever aan ons allen: 
 <img width="550" alt="Scherm­afbeelding 2023-03-13 om 11 54 29" src="https://user-images.githubusercontent.com/112856687/224681881-a8ae72cd-3e08-4628-a9e8-573c164a6403.png">
