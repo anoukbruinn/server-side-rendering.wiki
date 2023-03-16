@@ -26,11 +26,11 @@ Dit zijn de links naar de Figma's van mijn nieuwe design voor buurtcampus oost h
 [Wireframes](https://www.figma.com/file/6QbT1mdHkovwOzDbHUttaT/buurtcampus?node-id=0%3A1&t=1u915rWRuzGEdMw0-0)
 
 ## Bouwen 🛠
+Met dit project werk ik aan de hand van: Html, CSS. .Json, Js en api's. Hieronder heb ik een aantal voorbeelden van deze codes.
 
---
+
 
 ## integreren💃🏽
-
 --
 
 ## Testen ✅
