@@ -28,6 +28,13 @@ Dit zijn de links naar de Figma's van mijn nieuwe design voor buurtcampus oost h
 ## Bouwen 🛠
 Met dit project werk ik aan de hand van: Html, CSS. .Json, Js en api's. Hieronder heb ik een aantal voorbeelden van deze codes.
 
+### .Js
+<img width="550" alt="Scherm­afbeelding 2023-03-16 om 11 12 49" src="https://user-images.githubusercontent.com/112856687/225595928-9c7676b3-9c9b-45ce-b990-3f9a990bf735.png">
+
+### Ejs:
+<img width="550" alt="Scherm­afbeelding 2023-03-16 om 11 12 59" src="https://user-images.githubusercontent.com/112856687/225596074-3d7def72-58e5-4029-ad10-9d6b6bfe155e.png">
+### .Json
+<img width="550" alt="Scherm­afbeelding 2023-03-16 om 11 13 10" src="https://user-images.githubusercontent.com/112856687/225596127-cbe33561-11bb-493d-9a09-e02fd09df64d.png">
 
 
 ## integreren💃🏽
