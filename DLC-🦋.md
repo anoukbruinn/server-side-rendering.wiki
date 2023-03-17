@@ -61,4 +61,4 @@ C1: Bijvoorbeeld verwijzen naar mijn debriefing als bewijslast, echt laten weten
 
 C2: Meer voorbeelden toevoegen bijvoorbeeld. En bewijslast. (Eigenlijk "alles" in je wiki) Prioriteitenlijst.
 
-P: 
+P: Bijvoorbeeld een stukje code toevoegen. je kan ook per code aangeven wat voor code het is aan de hand van bijvoorbeeld (```js)
