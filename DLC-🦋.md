@@ -45,3 +45,20 @@ Met dit project werk ik aan de hand van: Html, CSS. .Json, Js en api's. Hieronde
 
 Elke keer opnieuw testen of het werkt. Aan de hand van npm start in de terminal, en daarna kijken of er errors zijn en of alles nog werkt op de internet server. Als dit niet zo was moest ik kijken wat er fout was.
 <img width="550" alt="Scherm­afbeelding 2023-03-13 om 12 04 57" src="https://user-images.githubusercontent.com/112856687/224684167-c286133c-ba6f-412d-93e8-dd492ee00bd5.png">
+
+
+## Feedback (Checkpoint)
+
+### Voor de checkpoint
+
+Voor de checkpoint hebben we elkaar feedback gegeven en gekeken naar elkaars bewijslast.
+<img width="643" alt="Scherm­afbeelding 2023-03-17 om 12 29 02" src="https://user-images.githubusercontent.com/112856687/225892910-0e35faab-c505-46a7-84f8-b6155dae8d44.png">
+ 
+
+### Tijdens de checkpoint
+
+C1: Bijvoorbeeld verwijzen naar mijn debriefing als bewijslast, echt laten weten wat voor bewijs ik heb zodat ik kan laten zien dat ik goed heb gecommuniceerd. 
+
+C2: Meer voorbeelden toevoegen bijvoorbeeld. En bewijslast. (Eigenlijk "alles" in je wiki) Prioriteitenlijst.
+
+P: 
